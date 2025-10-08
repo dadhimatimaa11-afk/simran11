@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<htm>
+    <head>
+        <title>happy birthday</title>
+        <style>
+            body{
+                background-image: ;
+                height: 100%;
+                margin: 0;
+            }
+            .birthday-card{
+                position: relative;
+                width: 300px;
+                height: 395px;
+                border: 10px solid ;
+                border-color: black;
+                border-width: 9px;
+                margin: 60px auto 0 auto;
+                box-shadow: inset 10px 0px 15px 0px black;
+                background-image: linear-gradient(to bottom, grey, rgba(255,255,255,0.5))
+                ,url("https://tse1.mm.bing.net/th/id/OIP.ZUJwYJIS6zG77x1gaa827wHaLG?w=640&h=959&rs=1&pid=ImgDetMain&o=7&rm=3");
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+           .text{
+            width: 80%;
+            height: 80%;
+            margin: auto;
+            font-family: cursive;
+           
+            >p{
+                font-size: 1.1em;
+                color: black;
+                list-style: 1.4;
+                font-style: italic;
+                text-align: center;
+                margin: 30xp auto 0 auto;
+            }
+        }
+        .title{
+            font-size: 1.1em;
+            margin: 60px auto 60px auto;
+
+        }
+        .cover-outer{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            margin: -10px 0 0 -10px;
+            border: 10px solid;
+            border-color: ;
+            backface-visibility: hidden;
+            transform-style: preserve-3d;
+            transform-origin: 0% 50%;
+            transform: perspective(800px) rotateY('0deg');
+            transition: all 0.8s ease-in-out;
+
+            img{
+                box-shadow: 0px 6px 11px 7px rbga(0,0,0,0.22);
+                border-radius: 5px;
+                height: 395px;
+            }
+        }
+        .cover-inner{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 10px solid;
+            border-color: black;
+            background-color: yellow;
+            margin: -10px 0px 0 -0px;
+            backface-visibility: visible;
+            filter: drop-shadow(2px 2px 4px black);
+            transform-style: preserve-3d;
+             transform-origin: 0% 50%;
+            transform: perspective(800px) rotateY('0deg');
+            transition: all 0.8s ease-in-out;
+            overflow: hidden;
+
+            img{
+                transform: rotateY(170deg);
+            }
+
+
+        }
+        .birthday-card:hover{
+            .cover-outer{
+                transform: perspective(800px) rotateY(-170deg);
+            }
+            .cover-inner{
+                transform: perspective(800px) rotateY(-170deg);
+                box-shadow: 7px 0 5px 0 rgb(0, 0, 0);
+                inset: 2px 0px 15px 0px rgb(5, 0, 0) ;
+            }
+
+        }
+           
+
+        </style>
+    </head>
+    <body  style="background-repeat: no-repeat; background-size: 100% 100%; background-attachment: fixed;" background="https://th.bing.com/th/id/R.d888227c4e37fc341d40b8ecc83cd193?rik=vk5%2fY%2bu0xBUscQ&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f04%2fDesktop-images-of-pink-wallpaper-backgrounds.jpg&ehk=2aCuK64bbOp0WZcZivHCdGHP8kPgDYTvqagQKZYfh8c%3d&risl=&pid=ImgRaw&r=0">
+    
+        
+        <div class="birthday-card">
+            <!--inner-->
+            <div class="cover-inner">
+                <img src="https://webneel.com/daily/sites/default/files/images/daily/07-2015/40-birthday-greetings-card-design.jpg" width="100%">
+
+            </div>
+
+
+
+
+            <!--outer-->
+            <div class="cover-outer">
+                <img src="https://img.freepik.com/premium-photo/happy-birthday-card-with-birthday-it_750792-32863.jpg" width="100%">
+
+            </div>
+
+            <!--text-->
+            <div class="text">
+                <p class="title">
+                    Happy Birthday <br> TO ME...
+                </p>
+                <p>
+                    I hope your special day will bring you lots of happiness
+                    love, and fun.
+                    you deserve them a lot. Enjoy!
+                </p>
+                <p>Hope your day goes great</p>
+
+            </div>
+
+        </div>
+    </body>
+</htm>
